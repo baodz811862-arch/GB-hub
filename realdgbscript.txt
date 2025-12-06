@@ -1,0 +1,208 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "ĐGB SCRIPT TỔNG HỢP",
+         Animation = "Youtube: by ĐGB"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=95929644511819",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Script vip"})
+     local Tab2o = MakeTab({Name = "Script menu redz"}
+     local Tab3o = MakeTab({Name = "Script hop server"})
+     local Tab4o = MakeTab({Name = "Script kaitun"})
+     local Tab5o = MakeTab({Name = "Script aimbot pvp"})
+     local Tab6o = MakeTab({Name = "Script fix lag"})
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "xeter vip1",
+    Callback = function()
+	getgenv().Version = "V1"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "datthg hub v4",
+    Callback = function()
+    getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://github.com/LuaCrack/DatThg/raw/refs/heads/main/DatThgEngV4"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "blue hub",
+    Callback = function()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+   end
+   }) 
+   
+   AddButton(Tab1o, {
+     Name = "quantum hub",
+    Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+     end
+     }) 
+     
+     AddButton(Tab2o, {
+     Name = "script tuananh ios",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/AnhTuanDzai-Hub/TuanAnhIOS/refs/heads/main/TuanAnhIOS-Main.Lua"))()
+     end
+     }) 
+   
+   AddButton(Tab2o, {
+     Name = "rubu hub v5",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Bubu2k/Rubutv/refs/heads/main/rubuhubv5.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab1o, {
+     Name = "teddy hub",
+    Callback = function()
+    repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TeddyHub.lua"))()
+     end
+     }) 
+     
+     AddButton(Tab2o, {
+     Name = "gravity hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab2o, {
+     Name = "omg hub",
+    Callback = function()
+    getgenv().Setting = {
+    JoinTeam = "Pirates"; -- Pirates/Marines
+}
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/ed4ceb1ed1328604023ed2017a8aa73e.lua"))()
+     end
+     }) 
+     
+     AddButton(Tab1o, {
+     Name = "night mystic v2",
+    Callback = function()
+    loadstring(game:HttpGet("https://pastefy.app/B6YlbRFj/raw"))()
+     end
+     }) 
+     
+     AddButton(Tab1o, {
+     Name = "tdt hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ThinhNek343/tdthub/refs/heads/main/maintdt.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab3o, {
+     Name = "chihy hop",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/noguchihyuga/script/refs/heads/main/hopserver.lua"))()
+      end
+      }) 
+    
+       AddButton(Tab3o, {
+     Name = "teddy hop ( cần get key )",
+    Callback = function()
+    repeat task.wait() until game:IsLoaded() and game:GetService("Players") and game.Players.LocalPlayer and game.Players.LocalPlayer:FindFirstChild("PlayerGui")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TEDDYHUB-FREEMIUM"))()
+     end
+     }) 
+     
+     AddButton(Tab4o, {
+     Name = "teddy kaitun ( ko cần key)",
+    Callback = function()
+    loadstring(game:HttpGet("https://pastefy.app/fadV8ldd/raw"))()
+      end
+      }) 
+      
+      AddButton(Tab1o, {
+     Name = "dragon kaitun",
+    Callback = function()
+    getgenv().Config_DragonHub = {
+    ["Team"] = 'Pirates',
+    ["Tween Speed"] = 300,
+    ["Skip Level"] = true,
+    ["Rainbow Haki"] = false, -- incoming soon
+    ["Pull Level"] = true,
+    ["Same Y"] = true,
+    ["Haki"] = {
+        ["Buso"] = true,
+        ["Skyjump"] = true, -- incoming soon
+        ["Flash Step"] = true, -- incoming soon
+    },
+    ["Melee"] = {
+        ["Auto Fully Fighting Style"] = true,
+    },
+    ["Sword"] = {
+        ["Saber"] = true,
+        ["Cursed Dual Katana"] = true,
+    },
+    ["Gun"] = {
+        ["Kabucha"] = false, -- incoming soon
+        ["Skull Guitar"] = true,
+    },
+    ["Webhook"] = {
+        ["Enabled"] = false,
+        ["WebhookUrl"] = "",
+    }
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Flontium2/Dragon-Hub/refs/heads/main/Kaitun.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab2o, {
+     Name = "falo hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/trungdao2k4/buffalo/refs/heads/main/buffalomain.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab5o, {
+     Name = "tsuol aim",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Tsuo7/TsuoHub/main/Tsuoscripts"))()
+      end
+      }) 
+      
+      AddButton(Tab6o, {
+     Name = "turbolite fix lag", 
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/TurboLite/Script/main/FixLag.lua"))()
+      end
+      }) 
+      
+      AddButton(Tab6o, {
+     Name = "fly gui v3",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))()
+      end
+      }) 
